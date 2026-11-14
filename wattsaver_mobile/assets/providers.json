@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-11-14",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -165,33 +165,6 @@
             ]
         },
         {
-            "name": "ΗΡΩΝ",
-            "program": "Blue More HOME",
-            "type": "Live",
-            "category": "Residential Electricity",
-            "price_kwh": 0.145,
-            "monthly_fee": 12.9,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "ΗΡΩΝ",
-                "2026",
-                "11",
-                "Blue More HOME",
-                "",
-                "",
-                "12.90",
-                "",
-                "0.145",
-                "Συνέπεια",
-                "24",
-                "",
-                "",
-                "60.75"
-            ]
-        },
-        {
             "name": "ΕΛΙΝΟΙΛ",
             "program": "Power On! Blue Home 12M",
             "type": "Live",
@@ -300,33 +273,6 @@
             ]
         },
         {
-            "name": "ΗΡΩΝ",
-            "program": "Blue Simple More HOME",
-            "type": "Live",
-            "category": "Residential Electricity",
-            "price_kwh": 0.199,
-            "monthly_fee": 0.0,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "ΗΡΩΝ",
-                "2026",
-                "11",
-                "Blue Simple More HOME",
-                "",
-                "",
-                "0.00",
-                "",
-                "0.199",
-                "",
-                "24",
-                "",
-                "",
-                "65.67"
-            ]
-        },
-        {
             "name": "VOLTON",
             "program": "Volton Blue Fixed Plus 12M",
             "type": "Live",
@@ -351,33 +297,6 @@
                 "Για τους τρεις (3) πρώτους μήνες εκπροσώπησης, προσφέρονται επιπλέον έκπτωση στη βασική τιμή προμήθειας, με την τελική τιμή να είναι ίση με 0,130€/kWh. Ισχύει για νέους πελάτες. Μη εμπορικά διαθέσιμο από 09/11/2026.",
                 "",
                 "66.35"
-            ]
-        },
-        {
-            "name": "ΗΡΩΝ",
-            "program": "Blue Generous Max HOME 5",
-            "type": "Live",
-            "category": "Residential Electricity",
-            "price_kwh": 0.168,
-            "monthly_fee": 11.9,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "ΗΡΩΝ",
-                "2026",
-                "11",
-                "Blue Generous Max HOME 5",
-                "",
-                "",
-                "11.90",
-                "",
-                "0.168",
-                "Συνέπεια",
-                "18",
-                "",
-                "",
-                "67.34"
             ]
         },
         {
@@ -1139,6 +1058,60 @@
             ]
         },
         {
+            "name": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+            "program": "Αέριο Οικιακό Πλήρες",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.09753,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+                "2026",
+                "11",
+                "Αέριο Οικιακό Πλήρες",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.09753",
+                "",
+                "12",
+                "",
+                "",
+                "32.18"
+            ]
+        },
+        {
+            "name": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+            "program": "Αέριο Οικιακό Κουζίνα",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.09753,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+                "2026",
+                "11",
+                "Αέριο Οικιακό Κουζίνα",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.09753",
+                "",
+                "12",
+                "",
+                "",
+                "32.18"
+            ]
+        },
+        {
             "name": "ENERWAVE",
             "program": "GasBuilding Win 2.0 | Κεντρικές Παροχές",
             "type": "Live",
@@ -1217,6 +1190,33 @@
                 "",
                 "",
                 "34.14"
+            ]
+        },
+        {
+            "name": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+            "program": "Αέριο Οικιακό Πλήρες Extra",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.09153,
+            "monthly_fee": 4.5,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+                "2026",
+                "11",
+                "Αέριο Οικιακό Πλήρες Extra",
+                "",
+                "",
+                "4.50",
+                "",
+                "0.09153",
+                "",
+                "24",
+                "",
+                "",
+                "34.70"
             ]
         },
         {
@@ -1573,33 +1573,6 @@
     ],
     "providers_business": [
         {
-            "name": "VOLTON",
-            "program": "Volton Blue Flat 18M Business 21 v2",
-            "type": "Live",
-            "category": "Business Electricity",
-            "price_kwh": 0.15902,
-            "monthly_fee": 9.9,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "VOLTON",
-                "2026",
-                "11",
-                "Volton Blue Flat 18M Business 21 v2",
-                "",
-                "",
-                "9.90",
-                "Έκπτωση συνέπειας 45%",
-                "0.15902",
-                "Έκπτωση συνέπειας 38.84%",
-                "18",
-                "Για τους τρεις (3) πρώτους μήνες εκπροσώπησης, προσφέρονται δωρεάν πάγια. Ισχύει για νέους πελάτες.",
-                "",
-                "62.38"
-            ]
-        },
-        {
             "name": "EUNICE",
             "program": "Small Business Secure 2.0",
             "type": "Live",
@@ -1627,30 +1600,30 @@
             ]
         },
         {
-            "name": "VOLTON",
-            "program": "Volton Blue Flat Business 21 v2",
+            "name": "ΔΕΗ",
+            "program": "MyBusinessEnter 10.26",
             "type": "Live",
             "category": "Business Electricity",
-            "price_kwh": 0.169,
-            "monthly_fee": 9.9,
+            "price_kwh": 0.1715,
+            "monthly_fee": 8.82,
             "discount_percent": 0.0,
             "color": "#d35400",
             "raw_data": [
                 "",
-                "VOLTON",
+                "ΔΕΗ",
                 "2026",
                 "11",
-                "Volton Blue Flat Business 21 v2",
+                "MyBusinessEnter 10.26",
                 "",
                 "",
-                "9.90",
-                "Έκπτωση συνέπειας 45%",
-                "0.169",
-                "Έκπτωση συνέπειας 35%",
+                "8.82",
+                "Πάγια Εντολή",
+                "0.1715",
+                "Πάγια Εντολή",
                 "12",
-                "Σε νέους πελάτες, προσφέρεται προωθητική ενέργεια όπου για τους πρώτους τρεις (3) μήνες εκπροσώπησης τα πάγια είναι μηδενικά.",
+                "Εμπορικά διαθέσιμο έως και 08.11.2026. Για παροχές με εγκατεστημένη ισχύ έως 35 kVA",
                 "",
-                "65.67"
+                "65.42"
             ]
         },
         {
@@ -1708,6 +1681,33 @@
             ]
         },
         {
+            "name": "VOLTON",
+            "program": "Volton Blue Flat Business 21 24M",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.16,
+            "monthly_fee": 14.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "VOLTON",
+                "2026",
+                "11",
+                "Volton Blue Flat Business 21 24M",
+                "",
+                "",
+                "14.90",
+                "",
+                "0.16",
+                "Συνέπεια 42.86%",
+                "24",
+                "",
+                "",
+                "67.70"
+            ]
+        },
+        {
             "name": "ΖΕΝΙΘ",
             "program": "Power Business Direct",
             "type": "Live",
@@ -1732,6 +1732,33 @@
                 "Σταθερό 12μηνο πρόγραμμα για μη-οικιακούς πελάτης έως 25 kVA",
                 "",
                 "69.64"
+            ]
+        },
+        {
+            "name": "ΔΕΗ",
+            "program": "MyBusiness Horeca 09.26",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.16562,
+            "monthly_fee": 15.58,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΔΕΗ",
+                "2026",
+                "11",
+                "MyBusiness Horeca 09.26",
+                "",
+                "",
+                "15.58",
+                "Πάγια Εντολή",
+                "0.16562",
+                "Πάγια Εντολή",
+                "12",
+                "Για εγκαταστάσεις τάσης ≤25kVA. Εποχική έκπτωση 0,020€/kWh για τις καταναλώσεις τους μήνες από Απρίλιο έως και Σεπτέμβριο (τελική βασική τιμή 0,1490€/kWh για τους μήνες αυτούς).",
+                "",
+                "70.23"
             ]
         },
         {
@@ -1816,30 +1843,30 @@
             ]
         },
         {
-            "name": "ΗΡΩΝ",
-            "program": "Blue Generous Max BUSINESS 5",
+            "name": "VOLTON",
+            "program": "Volton Blue Fixed Plus 18M v2",
             "type": "Live",
             "category": "Business Electricity",
-            "price_kwh": 0.179,
+            "price_kwh": 0.18,
             "monthly_fee": 13.9,
             "discount_percent": 0.0,
             "color": "#d35400",
             "raw_data": [
                 "",
-                "ΗΡΩΝ",
+                "VOLTON",
                 "2026",
                 "11",
-                "Blue Generous Max BUSINESS 5",
+                "Volton Blue Fixed Plus 18M v2",
                 "",
                 "",
                 "13.90",
                 "",
-                "0.179",
-                "Συνέπεια",
+                "0.18",
+                "Συνέπεια 35.71%",
                 "18",
+                "Για τους τρεις (3) πρώτους μήνες εκπροσώπησης, προσφέρεται επιπλέον έκπτωση στη βασική τιμή προμήθειας, με την τελική τιμή να είναι ίση με 0,150€/kWh. Ισχύει για νέους πελάτες.",
                 "",
-                "",
-                "72.97"
+                "73.30"
             ]
         },
         {
@@ -1867,6 +1894,33 @@
                 "Για τους τρεις (3) πρώτους μήνες εκπροσώπησης, προσφέρονται επιπλέον έκπτωση στη βασική τιμή προμήθειας, με την τελική τιμή να είναι ίση με 0,135€/kWh. Ισχύει για νέους πελάτες. Μη εμπορικά διαθέσιμο από 09/11/2026.",
                 "",
                 "73.30"
+            ]
+        },
+        {
+            "name": "VOLTON",
+            "program": "Volton Blue Flat Business 21 12M",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.18,
+            "monthly_fee": 15.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "VOLTON",
+                "2026",
+                "11",
+                "Volton Blue Flat Business 21 12M",
+                "",
+                "",
+                "15.90",
+                "",
+                "0.18",
+                "Συνέπεια 35.71%",
+                "12",
+                "",
+                "",
+                "75.30"
             ]
         },
         {
@@ -2221,7 +2275,7 @@
             ]
         },
         {
-            "name": "OTE ESTATE",
+            "name": "TELEKOM ESTATE",
             "program": "Ειδικό",
             "type": "Live",
             "category": "Business Electricity",
@@ -2231,7 +2285,7 @@
             "color": "#d35400",
             "raw_data": [
                 "",
-                "OTE ESTATE",
+                "TELEKOM ESTATE",
                 "2026",
                 "11",
                 "Ειδικό",
@@ -2843,6 +2897,33 @@
         }
     ],
     "gas_providers_business": [
+        {
+            "name": "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+            "program": "Αέριο Επαγγελματικό",
+            "type": "Live",
+            "category": "Business Gas",
+            "price_kwh": 0.09453,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΦΥΣΙΚΟ ΑΕΡΙΟ ΕΛΛΗΝΙΚΗ ΕΤΑΙΡΙΑ ΕΝΕΡΓΕΙΑΣ",
+                "2026",
+                "11",
+                "Αέριο Επαγγελματικό",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.09453",
+                "",
+                "12",
+                "",
+                "",
+                "31.19"
+            ]
+        },
         {
             "name": "ENERWAVE",
             "program": "GasBusiness Win 2.0",
