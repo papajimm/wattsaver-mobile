@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-15",
+    "last_updated": "2026-11-16",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -135,33 +135,6 @@
                 "Η τιμή του εκάστοτε μήνα ανακοινώνεται με την έκδοση της ΜΤΑ. Για τους μήνες Οκτώβριο, Νοέμβριο και Δεκέμβριο 2026 το ανώτατο όριο της Τελικής Τιμής Προμήθειας ανέρχεται στα 140€/MWh.",
                 "",
                 "57.10"
-            ]
-        },
-        {
-            "name": "NRG",
-            "program": "nrg fixed on time 24M",
-            "type": "Live",
-            "category": "Residential Electricity",
-            "price_kwh": 0.145,
-            "monthly_fee": 12.9,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "NRG",
-                "2026",
-                "11",
-                "nrg fixed on time 24M",
-                "",
-                "",
-                "12.90",
-                "",
-                "0.145",
-                "Εμπρόθεσμη Πληρωμή",
-                "24",
-                "",
-                "",
-                "60.75"
             ]
         },
         {
@@ -1627,33 +1600,6 @@
             ]
         },
         {
-            "name": "PROTERGIA",
-            "program": "Επαγγελματικό 3 Value Sure 12Μ 2.0",
-            "type": "Live",
-            "category": "Business Electricity",
-            "price_kwh": 0.1999,
-            "monthly_fee": 0.0,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "PROTERGIA",
-                "2026",
-                "11",
-                "Επαγγελματικό 3 Value Sure 12Μ 2.0",
-                "",
-                "",
-                "0.00",
-                "",
-                "0.1999",
-                "Εμπρόθεσμη Πληρωμή με Συνέπεια.",
-                "12",
-                "",
-                "",
-                "65.97"
-            ]
-        },
-        {
             "name": "ΖΕΝΙΘ",
             "program": "Power Business Prime Fixed 2Y >25 KVA",
             "type": "Live",
@@ -1897,6 +1843,33 @@
             ]
         },
         {
+            "name": "PROTERGIA",
+            "program": "Επαγγελματικό 1 Value Sure 24M",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.179,
+            "monthly_fee": 15.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "PROTERGIA",
+                "2026",
+                "11",
+                "Επαγγελματικό 1 Value Sure 24M",
+                "",
+                "",
+                "15.90",
+                "",
+                "0.179",
+                "Εμπρόθεσμη Πληρωμή",
+                "24",
+                "",
+                "",
+                "74.97"
+            ]
+        },
+        {
             "name": "VOLTON",
             "program": "Volton Blue Flat Business 21 12M",
             "type": "Live",
@@ -2083,33 +2056,6 @@
                 "",
                 "",
                 "95.53"
-            ]
-        },
-        {
-            "name": "PROTERGIA",
-            "program": "Value Seasonal Επαγγελματικό 1 (2026)",
-            "type": "Live",
-            "category": "Business Electricity",
-            "price_kwh": 0.29339,
-            "monthly_fee": 0.0,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "PROTERGIA",
-                "2026",
-                "11",
-                "Value Seasonal Επαγγελματικό 1 (2026)",
-                "",
-                "",
-                "0.00",
-                "",
-                "0.29339",
-                "",
-                "12",
-                "Μη εμπορικά διαθέσιμο",
-                "",
-                "96.82"
             ]
         },
         {
