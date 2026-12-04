@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -1086,6 +1086,33 @@
         },
         {
             "name": "ΔΕΗ",
+            "program": "myHomeGasControl 11.26",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.0649,
+            "monthly_fee": 14.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΔΕΗ",
+                "2026",
+                "12",
+                "myHomeGasControl 11.26",
+                "",
+                "",
+                "14.90",
+                "",
+                "0.0649",
+                "",
+                "18",
+                "Mηδενική εγγύηση για νέους πελάτες έως 31.12.2026",
+                "",
+                "36.32"
+            ]
+        },
+        {
+            "name": "ΔΕΗ",
             "program": "ΔΕΗ myHomeGasBenefit",
             "type": "Live",
             "category": "Residential Gas",
@@ -1298,6 +1325,33 @@
                 "",
                 "",
                 "39.09"
+            ]
+        },
+        {
+            "name": "ΔΕΗ",
+            "program": "myΒuilding GasControl 11.26",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.0799,
+            "monthly_fee": 14.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΔΕΗ",
+                "2026",
+                "12",
+                "myΒuilding GasControl 11.26",
+                "",
+                "",
+                "14.90",
+                "",
+                "0.0799",
+                "",
+                "18",
+                "",
+                "",
+                "41.27"
             ]
         },
         {
