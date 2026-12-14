@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -324,6 +324,33 @@
                 "Για τις πρώτες 120 ημέρες της σύμβασης (4 μήνες), η έκπτωση συνέπειας διαμορφώνεται σε 0.180 €/kWh και η τιμή μετά την εφαρμογή της σε 0,119 €/kWh",
                 "",
                 "73.57"
+            ]
+        },
+        {
+            "name": "NRG",
+            "program": "nrg fixed free",
+            "type": "Live",
+            "category": "Residential Electricity",
+            "price_kwh": 0.235,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "NRG",
+                "2026",
+                "12",
+                "nrg fixed free",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.235",
+                "",
+                "24",
+                "",
+                "",
+                "77.55"
             ]
         },
         {
@@ -1001,6 +1028,60 @@
                 "",
                 "",
                 "32.86"
+            ]
+        },
+        {
+            "name": "NRG",
+            "program": "nrg fixed GAS 24M",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.056,
+            "monthly_fee": 14.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "NRG",
+                "2026",
+                "12",
+                "nrg fixed GAS 24M",
+                "",
+                "",
+                "14.90",
+                "",
+                "0.056",
+                "",
+                "24",
+                "Η εφαρμογή της Ρήτρας Πρόωρης Αποχώρησης αναστέλλεται έως την ενσωμάτωση της Οδηγίας (ΕΕ) 2024/1788 στην ελληνική έννομη τάξη",
+                "",
+                "33.38"
+            ]
+        },
+        {
+            "name": "ΗΡΩΝ",
+            "program": "GAS BLUE MORE HOME",
+            "type": "Live",
+            "category": "Residential Gas",
+            "price_kwh": 0.056,
+            "monthly_fee": 14.9,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ΗΡΩΝ",
+                "2026",
+                "12",
+                "GAS BLUE MORE HOME",
+                "",
+                "",
+                "14.90",
+                "",
+                "0.056",
+                "",
+                "24",
+                "Η εφαρμογή της Ρήτρας Πρόωρης Αποχώρησης αναστέλλεται έως την ενσωμάτωση της Οδηγίας (ΕΕ) 2024/1788 στην ελληνική έννομη τάξη",
+                "",
+                "33.38"
             ]
         },
         {
