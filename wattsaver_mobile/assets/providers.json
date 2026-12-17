@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -324,6 +324,33 @@
                 "Για τις πρώτες 120 ημέρες της σύμβασης (4 μήνες), η έκπτωση συνέπειας διαμορφώνεται σε 0.180 €/kWh και η τιμή μετά την εφαρμογή της σε 0,119 €/kWh",
                 "",
                 "73.57"
+            ]
+        },
+        {
+            "name": "ENERWAVE",
+            "program": "Reward Stable Zero 24M 3.0",
+            "type": "Live",
+            "category": "Residential Electricity",
+            "price_kwh": 0.229,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ENERWAVE",
+                "2026",
+                "12",
+                "Reward Stable Zero 24M 3.0",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.229",
+                "Έκπτωση συνέπειας 0.051 €/kWh",
+                "24",
+                "Το προϊόν είναι εμπορικά διαθέσιμο από τις 04/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+                "",
+                "75.57"
             ]
         },
         {
@@ -1786,6 +1813,33 @@
                 "",
                 "",
                 "74.97"
+            ]
+        },
+        {
+            "name": "ENERWAVE",
+            "program": "Reward Stable Zero for Business Γ21 24Μ 2.0",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.229,
+            "monthly_fee": 0.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "ENERWAVE",
+                "2026",
+                "12",
+                "Reward Stable Zero for Business Γ21 24Μ 2.0",
+                "",
+                "",
+                "0.00",
+                "",
+                "0.229",
+                "",
+                "24",
+                "Το προϊόν είναι εμπορικά διαθέσιμο από τις 05/11/2026. Υφίσταται έκπτωση συνέπειας 0,051 €/kWh, η οποία εφαρμόζεται καθ’ όλη τη διάρκεια της συμβατικής περιόδου.",
+                "",
+                "75.57"
             ]
         },
         {
