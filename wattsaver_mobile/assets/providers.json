@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "regulated_charges": {
         "admie_monopasiko": 0.00999,
         "deddie_monopasiko_power": 6.21,
@@ -1627,33 +1627,6 @@
     ],
     "providers_business": [
         {
-            "name": "EUNICE",
-            "program": "Small Business Secure 2.0",
-            "type": "Live",
-            "category": "Business Electricity",
-            "price_kwh": 0.17,
-            "monthly_fee": 8.0,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "EUNICE",
-                "2026",
-                "12",
-                "Small Business Secure 2.0",
-                "",
-                "",
-                "8.00",
-                "",
-                "0.17",
-                "Συνέπεια",
-                "12",
-                "",
-                "",
-                "64.10"
-            ]
-        },
-        {
             "name": "ΖΕΝΙΘ",
             "program": "Power Business Prime Fixed 2Y >25 KVA",
             "type": "Live",
@@ -1789,6 +1762,33 @@
             ]
         },
         {
+            "name": "EUNICE",
+            "program": "SMALL BUSINESS SECURE 3.0",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.195,
+            "monthly_fee": 8.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "EUNICE",
+                "2026",
+                "12",
+                "SMALL BUSINESS SECURE 3.0",
+                "",
+                "",
+                "8.00",
+                "",
+                "0.195",
+                "Έκπτωση Συνέπειας",
+                "12",
+                "",
+                "",
+                "72.35"
+            ]
+        },
+        {
             "name": "PROTERGIA",
             "program": "Επαγγελματικό 1 Value Sure 24M",
             "type": "Live",
@@ -1897,33 +1897,6 @@
             ]
         },
         {
-            "name": "EUNICE",
-            "program": "Small Business Secure Night 2.0",
-            "type": "Live",
-            "category": "Business Electricity",
-            "price_kwh": 0.21,
-            "monthly_fee": 8.0,
-            "discount_percent": 0.0,
-            "color": "#d35400",
-            "raw_data": [
-                "",
-                "EUNICE",
-                "2026",
-                "12",
-                "Small Business Secure Night 2.0",
-                "",
-                "",
-                "8.00",
-                "",
-                "0.21",
-                "",
-                "12",
-                "",
-                "",
-                "77.30"
-            ]
-        },
-        {
             "name": "VOLTON",
             "program": "Volton Blue Flat 24M v2",
             "type": "Live",
@@ -2029,6 +2002,33 @@
                 "",
                 "",
                 "80.25"
+            ]
+        },
+        {
+            "name": "EUNICE",
+            "program": "SMALL BUSINESS SECURE NIGHT 3.0",
+            "type": "Live",
+            "category": "Business Electricity",
+            "price_kwh": 0.24,
+            "monthly_fee": 8.0,
+            "discount_percent": 0.0,
+            "color": "#d35400",
+            "raw_data": [
+                "",
+                "EUNICE",
+                "2026",
+                "12",
+                "SMALL BUSINESS SECURE NIGHT 3.0",
+                "",
+                "",
+                "8.00",
+                "",
+                "0.24",
+                "",
+                "12",
+                "",
+                "",
+                "87.20"
             ]
         },
         {
